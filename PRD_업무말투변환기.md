@@ -295,7 +295,7 @@ FastAPI는 Swagger UI를 기본 제공하므로 서버가 기동 중인 상태�
 1. GitHub 레포지토리 생성 (`biztalk_antigravity`)
 2. 디렉토리 구조 생성
 3. `.gitignore` 작성 — `.env` 반드시 포함
-4. Upstage API 키 발급 및 `.env` 파일 작성
+4. Upstage API 키 발급 및 `.env` 파일 준비
 5. `backend/requirements.txt` 작성하고 의존성(package)의 최신 버전(use context7)을 명시해야 함
 6. 가상환경(`.venv`) 폴더를 생성하고 `backend/requirements.txt` 명시된 의존성(package)을 가상환경 폴더에 설치해야 함
 
